@@ -1,0 +1,14 @@
+[Unit]
+Description=Decentralized Log Listener
+After=network.target
+
+[Service]
+Type=simple
+User=fnm
+WorkingDirectory=YOUR_PATH
+ExecStart=/usr/bin/node YOUR_PATH/logger.js
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
