@@ -1,0 +1,9 @@
+{
+"bundleName": "logintest",
+"commands": ["systemctl restart apache2.service"],
+"filesToCopy": [{"source":"/tmp/login.php","destination":"/var/www/frontend/login.php" }],
+"targetMachine": "frontend",
+"description":"optional explanation",
+"version":"might not use idk"
+
+}
