@@ -3,18 +3,26 @@
 require_once('path.inc');
 require_once('get_host_info.inc');
 require_once('rabbitMQLib.inc');
+require_once('frontend/logger.php');
 
 //Change username(testUser) and password(admin) to other credential based
 //on whoever is running the database. (or just make a new user)
 $db = new mysqli('127.0.0.1', "testUser", "admin", "website_data");
+
+if ($db->connect_error) {
+    sendErrorLog("FATAL: Database connection failed - " . $db->connect_error);
+    die("Database connection failed.");
+}
 
 function doLogin($email, $password)
 {
 	global $db;
 	$st = $db->prepare("SELECT id, email, username, password from Users WHERE Users.email = ?");
 	$st->bind_param("s", $email);
-	$st->execute();
-	$res = $st->get_result();
+	if (!$st->execute()) {
+    	sendErrorLog("Database query failed during login: " . $st->error);
+	}
+$res = $st->get_result();
 	$fetch = $res->fetch_assoc();
 
 	if(empty($fetch)){
