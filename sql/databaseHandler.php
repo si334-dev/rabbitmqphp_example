@@ -3,7 +3,7 @@
 require_once('path.inc');
 require_once('get_host_info.inc');
 require_once('rabbitMQLib.inc');
-require_once('frontend/logger.php');
+require_once('logger.php');
 
 //Change username(testUser) and password(admin) to other credential based
 //on whoever is running the database. (or just make a new user)
