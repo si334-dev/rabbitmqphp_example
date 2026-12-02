@@ -1,5 +1,10 @@
+head{
+	font-family: 'Unica One';
+}
+
 body{
 	background-color: white;
+	font-family: 'Unica One'; 
 }
 
 main{
