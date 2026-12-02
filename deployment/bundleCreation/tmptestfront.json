@@ -1,0 +1,9 @@
+{
+"bundleName": "tmptestfront",
+"commands": ["touch /tmp/tester", "touch /tmp/tester2"],
+"filesToCopy": [{"source":"/tmp/test.txt","destination":"/tmp/remote.txt" }],
+"targetMachine": "frontend",
+"description":"optional explanation",
+"version":"might not use idk"
+
+}
