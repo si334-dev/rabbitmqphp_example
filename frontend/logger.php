@@ -10,7 +10,7 @@ function sendErrorLog($errorMessage, $rabbitIp = '100.92.251.116') {
     ]);
 
     $payload = json_encode([
-        'properties' => [],
+        'properties' => (object) [],
         'routing_key' => '',
         'payload' => $data,
         'payload_encoding' => 'string'
