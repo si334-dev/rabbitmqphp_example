@@ -26,4 +26,6 @@ function sendErrorLog($errorMessage, $rabbitIp = '100.92.251.116') {
     curl_exec($ch);
     curl_close($ch);
 }
+
+sendErrorLog("TEST LOG YAY");
 ?>
