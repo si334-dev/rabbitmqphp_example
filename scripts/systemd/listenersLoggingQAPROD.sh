@@ -11,7 +11,7 @@ Type=simple
 User=root
 ExecStart=/bin/node /home/vboxuser/git/rabbitmqphp_example/decentral_logging/logger.js
 WorkingDirectory= /home/vboxuser/
-Restart=on-failure
+Restart=always
 RestartSec=5
 
 [Install]
